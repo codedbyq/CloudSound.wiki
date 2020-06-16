@@ -41,8 +41,7 @@
 | `updated_at`    | datetime      | not null                       |
 * `user_id` references `users`
 * `song_id` references `songs`
-* index on `artist_id`
-* index on `title, unique: true`
+* index on [:song_id, :user_id], unique: true
 
 ## `follows`
 | **column name** | **data type** | **details**                    |
@@ -54,5 +53,4 @@
 | `updated_at`    | datetime      | not null                       |
 * `user_id` references `users`
 * `following_id` references `users`
-* index on `user_id`
-* index on `following_id`
+* index on [:song_id, :user_id], unique: true
