@@ -37,11 +37,12 @@
 | `id`            | integer       | not null, primary key          |
 | `user_id`       | integer       | not null, indexed, foreign key |
 | `song_id`       | integer       | not null, indexed, foreign key |
+| `body`          | string        | not null                       |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 * `user_id` references `users`
 * `song_id` references `songs`
-* index on [:song_id, :user_id], unique: true
+* index on ```[:song_id, :user_id], unique: true```
 
 ## `follows`
 | **column name** | **data type** | **details**                    |
@@ -53,4 +54,4 @@
 | `updated_at`    | datetime      | not null                       |
 * `user_id` references `users`
 * `following_id` references `users`
-* index on [:song_id, :user_id], unique: true
+* index on ```[:song_id, :user_id], unique: true```
