@@ -1,7 +1,7 @@
 Welcome to the CloudSound wiki!
 
 # CloudSound Design Documents
-* [MVP List](https://www.google.com)
+* [MVP List](https://github.com/codedbyq/CloudSound/wiki/MVP-List)
 * [Schema](https://github.com/codedbyq/CloudSound/wiki/Schema)
 * [Sample State](https://github.com/codedbyq/CloudSound/wiki/Sample-State)
 * [Frontend Routes and Components](https://github.com/codedbyq/CloudSound/wiki/Frontend-Routes)
