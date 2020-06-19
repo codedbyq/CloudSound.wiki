@@ -31,7 +31,7 @@
 * stores album cover in ActiveStorage
 * stores song url in ActiveStorage
 
-## `likes`
+## `comments`
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
 | `id`            | integer       | not null, primary key          |
