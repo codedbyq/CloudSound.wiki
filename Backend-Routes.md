@@ -24,9 +24,10 @@
 * ```DELETE /api/songs/:song_id/likes``` - a user can delete their comment from a song
 
 ### ```follows```
-* ```POST /api/users/:user_id/follows``` - follows a user
-* ```DELETE /api/users/:user_id/follows``` - unfollows a user
+* ```POST /api/follows``` - follows a user
+* ```DELETE /api/follows``` - unfollows a user
 
 
 
-_Note: likes does not include a_ ```GET``` _route because we will have these routes render the_ ```api/chirps/show.json.jbuilder``` _view. See [Sample State](https://github.com/codedbyq/CloudSound/wiki/Sample-State)._
+
+_Note: ```comments``` does not include a_ ```GET``` _route because we will have these routes render the_ ```api/chirps/show.json.jbuilder``` _view. See [Sample State](https://github.com/codedbyq/CloudSound/wiki/Sample-State)._
