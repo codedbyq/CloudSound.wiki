@@ -9,12 +9,12 @@ CloudSound, a Soundcloud clone, is an application that combines the characterist
 
 ### 3. Songs (06/25/2020, 3 days)
 * Logged in users can upload songs
-* Users can view other users songs
+* Users can play other users songs progress bar with continuous play
 * Logged in users can edit an existing songs information
 
-### 4. Likes (06/28/2020, 2 days)
-* Logged in users can 'like' songs
-* The like count is displayed for each song
+### 4. Comments (06/28/2020, 2 days)
+* Logged in users can comment on songs
+* The comments are displayed for each song
 
 ### 5. Homepage and Profile (06/30/2020, 1 day)
 * Users have a homepage that features popular songs that other user's uploaded
@@ -24,3 +24,8 @@ CloudSound, a Soundcloud clone, is an application that combines the characterist
 * Users can search for other users through text to see that user's profile
 
 ### 7. Production README (07/02/2020, 0.5 days)
+
+### Future additions
+* Likes
+* Wave forms on the songs display page
+* Playlists
