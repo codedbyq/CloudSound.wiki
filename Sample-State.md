@@ -7,25 +7,25 @@
         id: 1,
         title: "BUTTERFLY EFFECT",
         artistId: 3,
-        likerIds: [1, 12],
+        commenterIds: [1, 12],
       },
       2: {
         id: 2,
         title: "A man",
         artistId: 3,
-        likerIds: [5, 16],
+        comenterIds: [5, 16],
       },
       3: {
         id: 3,
         body: "Lens",
         artistId: 6,
-        likerIds: [3],
+        commenterIds: [3],
       },
       4: {
         id: 4,
         body: "Chanel",
         artistId: 6,
-        likerIds: [2, 4, 7, 25],
+        commenterIds: [2, 4, 7, 25],
       }
     },
     users: {
@@ -33,13 +33,13 @@
         id: 3,
         username: "travis_scott",
         artistSongIds: [1, 2],
-        likedSongIds: [3],       
+        commentedSongIds: [3],       
       },
       6: {
         id: 6,
         username: "blonded",
         authoredSongIds: [3, 4],
-        likedSongIds: [7, 11, 20], 
+        commentedSongIds: [7, 11, 20], 
       }
     },
   },
