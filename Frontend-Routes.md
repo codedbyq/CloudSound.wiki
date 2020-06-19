@@ -24,5 +24,7 @@ The following routes, defined in ```App```, will render components between the `
      * ```SongForm```
 * ```/songs/:songId```
      * ```SongShow```
+          * ```SongDetails```
+          * ```Comments```
 * ```/songs/:songId/edit```
      * ```SongForm```
