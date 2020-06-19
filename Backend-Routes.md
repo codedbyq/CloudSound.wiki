@@ -19,9 +19,9 @@
 * ```PATCH /api/songs``` - edit a song
 * ```DELETE /api/songs``` - delete a song
 
-### ```likes```
-* ```POST /api/songs/:song_id/likes``` - likes a song
-* ```DELETE /api/songs/:song_id/likes``` - unlikes a song
+### ```comments```
+* ```POST /api/songs/:song_id/likes``` - adds a comment to a song
+* ```DELETE /api/songs/:song_id/likes``` - a user can delete their comment from a song
 
 ### ```follows```
 * ```POST /api/users/:user_id/follows``` - follows a user
