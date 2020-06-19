@@ -27,5 +27,6 @@ CloudSound, a Soundcloud clone, is an application that combines the characterist
 
 ### Future additions
 * Likes
+* Following
 * Wave forms on the songs display page
 * Playlists
