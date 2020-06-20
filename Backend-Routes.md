@@ -30,4 +30,4 @@
 
 
 
-_Note: ```comments``` does not include a_ ```GET``` _route because we will have these routes render the_ ```api/chirps/show.json.jbuilder``` _view. See [Sample State](https://github.com/codedbyq/CloudSound/wiki/Sample-State)._
+_Note: ```comments``` does not include a_ ```GET``` _route because we will have these routes render the_ ```api/songs/show.json.jbuilder``` _view. See [Sample State](https://github.com/codedbyq/CloudSound/wiki/Sample-State)._
