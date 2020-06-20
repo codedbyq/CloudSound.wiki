@@ -20,8 +20,8 @@
 * ```DELETE /api/songs``` - delete a song
 
 ### ```comments```
-* ```POST /api/songs/:song_id/likes``` - adds a comment to a song
-* ```DELETE /api/songs/:song_id/likes``` - a user can delete their comment from a song
+* ```POST /api/songs/:song_id/comment``` - adds a comment to a song
+* ```DELETE /api/songs/:song_id/comment``` - a user can delete their comment from a song
 
 ### ```follows```
 * ```POST /api/follows``` - follows a user
